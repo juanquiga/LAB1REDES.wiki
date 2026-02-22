@@ -29,13 +29,15 @@ Por lo cual, la direccion IP ´de la interfaz  LAN del router es el default gate
 Por ultimo, la red WAN, tambien tiene sus respectivas direcciones IP, las cuales son las que enlazan a los routers.
 <img width="1035" height="728" alt="image" src="https://github.com/user-attachments/assets/77de26f4-c0cd-482c-9412-a187c7cd20af" />
 <img width="1036" height="726" alt="image" src="https://github.com/user-attachments/assets/a86957ac-a18f-4cc7-8893-b09124add8f4" />
+Es de suma importancia que se activaron ambos routers mediante la interfaz gráfica dándole on a port status. Y también es importante mencionar que, según lo mostrado, se configuraron rutas estaticas con tal de permitir la comunicacion entre las redes.
+También, se activo el servicio http, para que el servidor pudiese responder a las peticiones web
+<img width="1042" height="726" alt="image" src="https://github.com/user-attachments/assets/1355654a-a150-4145-9912-5dced156fa71" />
 
+En resumen:
 
-
- 
 - Asignación de direcciones IP a cada dispositivo.
-- Configuración de puerta de enlace predeterminada.
+- Configuración de default gateway.
 - Activación de interfaces en routers.
 - Habilitación del servicio HTTP en el servidor.
-
+ 
 La estructura permite separar la red interna de la red externa simulada.
