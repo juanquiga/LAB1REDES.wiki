@@ -40,4 +40,4 @@ Para la implementación en la simulación, se plantearon las siguientes pregunta
 
 ## Nota sobre el Uso de la Herramienta
 
-ChatGPT fue utilizado únicamente como apoyo para reforzar la comprensión de los conceptos y orientar la resolución del desafío. El diseño, la configuración y la implementación final fueron realizados por los integrantes del grupo.
+ChatGPT fue utilizado únicamente como apoyo para reforzar la comprensión de los conceptos y orientar la resolución del desafío.
