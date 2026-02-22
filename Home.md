@@ -1,113 +1,111 @@
-DESAFÍO: NAVEGACIÓN POR LA RED – FAMILIA PÉREZ
+# Navegación por la Red – Familia Pérez
 
-1. Introducción
+## 1. Introducción
 
-En este laboratorio se diseñó e implementó una red doméstica completa en Cisco Packet Tracer que permite a la familia Pérez navegar por el sitio web disneyplus.com desde diferentes dispositivos.
+En el presente laboratorio se diseñó e implementó una red doméstica utilizando Cisco Packet Tracer, con el fin de permitir a la familia Pérez acceder al sitio web disneyplus.com desde diferentes dispositivos dentro del hogar.
 
-La solución integra una red LAN, una WLAN y una red WAN simulada mediante Cloud-PT, además de un servidor remoto que representa el centro de datos de Disney+.
+La solución integra una red de área local (LAN), una red inalámbrica (WLAN) y una red de área amplia (WAN) simulada mediante el dispositivo Cloud-PT, así como un servidor remoto que representa el servicio en la nube.
 
+El propósito fue demostrar técnicamente la comunicación de datos entre dispositivos locales y un servidor externo.
 
+---
 
-2. Análisis del Problema
+## 2. Descripción de la Topología
 
-La familia Pérez necesita:
-	•	Conectividad cableada e inalámbrica.
-	•	Acceso a Internet.
-	•	Comunicación con un servidor remoto.
-	•	Validación técnica del flujo de datos.
+La topología implementada corresponde a una estructura en estrella extendida y se compone de tres segmentos principales:
 
+### Red Local (LAN)
+- PC conectada a un switch.
+- Switch conectado al router principal.
+- Access Point conectado al switch.
+- Dispositivos inalámbricos (Laptop y Smartphone) conectados al Access Point.
 
+### Red WAN
+- El router doméstico se conecta a un segundo router que simula la red del proveedor de servicios.
+- La comunicación hacia Internet se representa mediante el dispositivo Cloud-PT.
 
-3. Topología Implementada
+### Centro de Datos
+- El segundo router se conecta a un switch.
+- El switch se conecta al servidor que representa el servicio de Disney+.
 
-Se implementó una topología en estrella extendida compuesta por:
+Esta estructura permite separar claramente la red interna del hogar de la red externa simulada.
 
-Red LAN:
-	•	PC conectada a Switch.
-	•	Switch conectado al Router principal.
-	•	Access Point conectado al Switch.
-	•	Smartphone y Laptop conectados vía WLAN.
+---
 
-Red WAN:
-	•	Router doméstico conectado a un segundo router.
-	•	Conexión hacia Cloud-PT que simula Internet.
+## 3. Elementos de Red Utilizados
 
-Centro de Datos:
-	•	Router conectado a Switch.
-	•	Switch conectado al Server.
+- PC (dispositivo cableado)
+- Laptop (dispositivo inalámbrico)
+- Smartphone (dispositivo inalámbrico)
+- Switch
+- Access Point
+- Router doméstico
+- Router del proveedor (ISP)
+- Cloud-PT
+- Server-PT
 
-Esta estructura permite separar la red interna de la red pública simulando un entorno real.
+Cada dispositivo cumple una función específica dentro del proceso de comunicación.
 
+---
 
+## 4. Tipos de Red Implementados
 
-4. Elementos de Red
+- LAN: Red cableada dentro del hogar.
+- WLAN: Red inalámbrica mediante Access Point.
+- WAN: Red de área amplia simulada a través del dispositivo Cloud-PT.
 
-PC – Dispositivo cableado.
-Laptop – Dispositivo inalámbrico.
-Smartphone – Dispositivo inalámbrico.
-Switch – Conecta dispositivos dentro de la LAN.
-Access Point – Permite conexión WLAN.
-Router doméstico – Interconecta LAN y WAN.
-Router ISP – Simula proveedor de Internet.
-Cloud-PT – Simula la red WAN.
-Server – Representa el servicio Disney+.
+---
 
+## 5. Arquitectura de Red
 
+Se implementó una arquitectura Cliente-Servidor.
 
-5. Tipos de Red
+Los dispositivos finales (PC, Laptop y Smartphone) actúan como clientes, mientras que el Server-PT funciona como servidor con el servicio HTTP habilitado.
 
-LAN – Red local cableada.
-WLAN – Red inalámbrica.
-WAN – Red de área amplia simulada mediante Cloud-PT.
+---
 
+## 6. Protocolos Utilizados
 
+Durante la comunicación se emplearon los siguientes protocolos:
 
-6. Arquitectura
+- HTTP
+- TCP
+- IP
+- Ethernet
+- WiFi
 
-Se utilizó arquitectura Cliente-Servidor.
+Estos protocolos permiten el transporte adecuado de la información desde los dispositivos del hogar hasta el servidor remoto.
 
-Clientes:
-	•	PC
-	•	Laptop
-	•	Smartphone
+---
 
-Servidor:
-	•	Server-PT con servicio HTTP activo.
+## 7. Validación de la Comunicación
 
+La verificación del funcionamiento se realizó mediante:
 
-7. Protocolos Utilizados
+- Pruebas con el comando ping para comprobar conectividad.
+- Acceso al servidor mediante navegador web.
+- Uso del modo simulación para observar el recorrido de los paquetes.
 
-HTTP – Navegación web
-TCP – Transporte confiable
-IP – Direccionamiento
-Ethernet – Comunicación cableada
-WiFi – Comunicación inalámbrica
+Se evidenció el correcto envío y recepción de datos entre la red local y el servidor remoto.
 
+---
 
-8. Validación Técnica
+## 8. Dificultades Presentadas
 
-Se verificó la comunicación mediante:
-	•	Comando ping entre dispositivos.
-	•	Acceso web al servidor.
-	•	Modo simulación para observar encapsulamiento.
+Durante el desarrollo se presentaron inconvenientes relacionados con:
 
-Se comprobó el funcionamiento correcto del modelo OSI en la transmisión de datos.
+- Configuración inicial de direcciones IP.
+- Definición del gateway predeterminado.
+- Activación de interfaces en los routers.
 
+Estos problemas fueron solucionados mediante revisión y ajuste de la configuración.
 
+---
 
-9. Desafíos Encontrados
-	•	Configuración inicial de interfaces.
-	•	Enrutamiento entre routers.
-	•	Asignación correcta de gateway.
+## 9. Conclusión
 
-Los problemas se resolvieron revisando direccionamiento IP y estado de interfaces.
+La solución implementada permitió integrar una red doméstica con servicios en la nube de manera funcional.
 
+El uso de dos routers facilitó la simulación de una separación real entre la red local y la red del proveedor de Internet.
 
-
-10. Conclusión
-
-La implementación demuestra cómo una red doméstica puede integrarse con servicios en la nube utilizando una arquitectura estructurada.
-
-El uso de routers separados para LAN y WAN permitió simular de forma más realista la conexión a Internet.
-
-La validación confirmó el correcto funcionamiento de los protocolos del modelo OSI y TCP/IP.
+Las pruebas realizadas confirmaron el correcto funcionamiento de la comunicación de datos bajo el modelo OSI y el conjunto de protocolos TCP/IP.
